@@ -1,0 +1,24 @@
+div{
+   background-color: rgb(214, 232, 240);
+   height: 400px;
+   width: 250px;
+   margin: 20px;
+   padding:10px;
+   border:2px solid rgb(8, 17, 16);
+   border-color:rgb(43, 15, 201);
+   border-radius:3px;
+}
+
+p{
+   color:rgb(37, 15, 73);
+}
+
+button{
+   color:rgb(18, 5, 39);
+   background-color: rgb(195, 248, 230);
+ 
+}
+
+img {
+  display: inline-block;
+}
